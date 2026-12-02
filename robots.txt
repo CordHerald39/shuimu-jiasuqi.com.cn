@@ -1,0 +1,24 @@
+User-agent: *
+Allow: /
+# 广告位均为标注来源的第三方推广，不阻止抓取，但建议不作为落地页
+Disallow: /*?utm_
+Disallow: /*?aff=
+
+# 弹窗广告资源放行：ad.js 与广告主图必须可抓，否则弹窗首屏会缺图
+Allow: /assets/js/ad.js
+Allow: /assets/img/
+
+# 主流搜索蜘蛛
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+Sitemap: https://shuimu-jiasuqi.com.cn/sitemap.xml
